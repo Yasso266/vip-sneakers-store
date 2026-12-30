@@ -5,12 +5,12 @@ var NL = String.fromCharCode(10);
 var STORAGE_KEY = "vip_sneakers_cart_v1";
 
 var products = [
-  { id: 1, brand: "New Balance", name: "New Balance 530 - White", price: 1250, img: "Images/shoe1.jpeg", pos: "center 80%" },
-  { id: 2, brand: "New Balance", name: "New Balance 530 - Black", price: 1250, img: "Images/shoe2.jpeg", pos: "center 80%" },
-  { id: 3, brand: "ASICS", name: "ASICS Gel Black", price: 1500, img: "Images/shoe3.jpeg", pos: "center 80%" },
-  { id: 4, brand: "ASICS", name: "ASICS Gel Kayano 14", price: 1500, img: "Images/shoe4.jpeg", pos: "center 80%" },
-  { id: 5, brand: "ASICS", name: "ASICS Gel NYC - Blue", price: 1500, img: "Images/shoe5.jpeg", pos: "center 80%" },
-  { id: 6, brand: "Nike", name: "Nike Air Force 1 - White", price: 1000, img: "Images/shoe6.jpeg", pos: "center" }
+  { id: 1, brand: "New Balance", name: "New Balance 530 - White", price: 1250, img: "shoe1.jpeg", pos: "center 80%" },
+  { id: 2, brand: "New Balance", name: "New Balance 530 - Black", price: 1250, img: "shoe2.jpeg", pos: "center 80%" },
+  { id: 3, brand: "ASICS", name: "ASICS Gel Black", price: 1500, img: "shoe3.jpeg", pos: "center 80%" },
+  { id: 4, brand: "ASICS", name: "ASICS Gel Kayano 14", price: 1500, img: "shoe4.jpeg", pos: "center 80%" },
+  { id: 5, brand: "ASICS", name: "ASICS Gel NYC - Blue", price: 1500, img: "shoe5.jpeg", pos: "center 80%" },
+  { id: 6, brand: "Nike", name: "Nike Air Force 1 - White", price: 1000, img: "shoe6.jpeg", pos: "center" }
 ];
 
 var cart = loadCart();
